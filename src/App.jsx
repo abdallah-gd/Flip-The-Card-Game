@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import Card from "./Card";
+import StartingPage from "./StartingPage";
 
 function createShuffledDeck() {
   // create 10 pair values (1..10) => 20 cards total for a 10x2 grid
@@ -139,6 +140,7 @@ export default function App() {
           You won in {moves} moves! 🎉
         </div>
       )}
+      {/* <StartingPage /> */}
     </div>
   );
 }
